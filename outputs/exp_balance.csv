@@ -1,0 +1,6 @@
+check,free,control,p_value
+Assigned users (sample ratio test),21098.0,20902.0,0.3389
+Pre-launch orders/user,3.4076,3.4141,0.8257
+Pre-launch GMV/user,1961.7794,1972.9106,0.5337
+Pre-launch margin/user,331.3982,333.5692,0.4845
+City mix of ordering users (chi-square),,,0.3426

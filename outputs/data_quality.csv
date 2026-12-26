@@ -1,0 +1,7 @@
+issue,rows_affected,fix
+Duplicate order rows,3702,Dropped. 1133 were byte-identical; the rest differed only in city spelling or UTC/IST stamp
+Rows stamped in UTC (legacy_pos),102224,Added 5h30m to get IST
+Non-standard city spellings (raw rows),102359,Mapped to 4 cities; checked against store master
+"Test orders (is_test, C_TEST_QA, GMV 1), after de-duplication",900,Dropped
+"Refund rows (negative GMV), after de-duplication",10005,Attached to the parent order; period and hour follow the parent
+"Cancelled orders, after de-duplication",8661,Excluded from delivered orders

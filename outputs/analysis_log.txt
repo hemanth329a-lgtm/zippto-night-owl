@@ -1,0 +1,158 @@
+
+== margin_day_night
+         orders      gmv  discount  net_revenue   rider  packaging   store  margin  refund  margin_after_refunds
+day    144383.0  575.301    11.726      138.986  34.812        7.0   0.000  97.174  10.415                86.759
+night   29343.0  475.076    10.840      113.710  58.000        7.0  70.231 -21.522  12.916               -34.438
+
+== margin_city_band
+                              orders      gmv  discount  net_revenue  rider  packaging    store  margin  refund  margin_after_refunds
+Bengaluru 1 Night 00-04      10070.0  477.321    10.742      114.393   58.0        7.0   51.162  -1.769  13.288               -15.057
+          2 Morning 04-12    10267.0  573.549    11.271      138.701   34.0        7.0    0.000  97.701  10.675                87.027
+          3 Afternoon 12-17  13182.0  582.584    12.124      140.501   34.0        7.0    0.000  99.501  10.304                89.197
+          4 Evening 17-22    20273.0  570.531    11.563      137.973   34.0        7.0    0.000  96.973  10.481                86.491
+          5 Late 22-24        4957.0  570.441    12.022      137.852   42.0        7.0    0.000  88.852  10.780                78.073
+Gurugram  1 Night 00-04       5239.0  471.391    10.920      112.685   58.0        7.0   98.339 -50.655  12.877               -63.532
+          2 Morning 04-12     5413.0  575.991    11.787      139.125   34.0        7.0    0.000  98.125  11.299                86.825
+          3 Afternoon 12-17   7121.0  581.654    11.956      140.334   34.0        7.0    0.000  99.334  10.679                88.655
+          4 Evening 17-22    10625.0  575.865    12.069      139.035   34.0        7.0    0.000  98.035   9.940                88.095
+          5 Late 22-24        2611.0  575.904    11.073      139.263   42.0        7.0    0.000  90.263   9.194                81.069
+Hyderabad 1 Night 00-04       5061.0  478.212    11.075      114.655   58.0        7.0  101.798 -52.143  11.500               -63.643
+          2 Morning 04-12     5523.0  570.676    11.846      137.943   34.0        7.0    0.000  96.943  11.282                85.660
+          3 Afternoon 12-17   7035.0  575.410    11.287      139.107   34.0        7.0    0.000  98.107   9.609                88.498
+          4 Evening 17-22    10467.0  575.752    12.139      138.995   34.0        7.0    0.000  97.995   9.885                88.109
+          5 Late 22-24        2556.0  581.587    11.727      140.369   42.0        7.0    0.000  91.369  10.009                81.360
+Mumbai    1 Night 00-04       8973.0  472.939    10.770      113.008   58.0        7.0   57.417  -9.408  13.321               -22.729
+          2 Morning 04-12     9342.0  573.711    11.810      138.618   34.0        7.0    0.000  97.618  10.247                87.371
+          3 Afternoon 12-17  12097.0  576.831    11.423      139.390   34.0        7.0    0.000  98.390  10.981                87.409
+          4 Evening 17-22    18382.0  574.075    11.615      138.741   34.0        7.0    0.000  97.741  10.081                87.660
+          5 Late 22-24        4532.0  577.300    11.822      139.405   42.0        7.0    0.000  90.405  11.640                78.765
+
+== margin_band
+                    orders      gmv  discount  net_revenue  rider  packaging   store  margin  refund  margin_after_refunds
+1 Night 00-04      29343.0  475.076    10.840      113.710   58.0        7.0  70.231 -21.522  12.916               -34.438
+2 Morning 04-12    30545.0  573.512    11.631      138.614   34.0        7.0   0.000  97.614  10.765                86.849
+3 Afternoon 12-17  39435.0  579.372    11.729      139.881   34.0        7.0   0.000  98.881  10.456                88.426
+4 Evening 17-22    59747.0  573.485    11.770      138.577   34.0        7.0   0.000  97.577  10.158                87.419
+5 Late 22-24       14656.0  575.479    11.740      139.023   42.0        7.0   0.000  90.023  10.629                79.394
+
+== store_night_pnl
+                    orders  before_store  orders_per_night  unit_before_store  breakeven_orders_per_night  pnl_8_weeks
+store_id city                                                                                                         
+SHYD00   Hyderabad    1260     60986.508            22.500             48.402                      47.519   -67813.492
+SGUR01   Gurugram     1340     61363.183            23.929             45.793                      50.226   -67436.817
+SGUR00   Gurugram     1269     61383.370            22.661             48.371                      47.549   -67416.630
+SHYD02   Hyderabad    1240     61779.424            22.143             49.822                      46.164   -67020.576
+SGUR03   Gurugram     1322     62508.339            23.607             47.283                      48.643   -66291.661
+SHYD01   Hyderabad    1263     62729.845            22.554             49.667                      46.308   -66070.155
+SGUR02   Gurugram     1308     64565.157            23.357             49.362                      46.595   -64234.843
+SHYD03   Hyderabad    1298     65808.048            23.179             50.700                      45.365   -62991.952
+SMUM03   Mumbai       2245    102739.102            40.089             45.764                      50.258   -26060.898
+SMUM01   Mumbai       2248    106810.265            40.143             47.513                      48.407   -21989.735
+SMUM00   Mumbai       2169    106967.299            38.732             49.316                      46.638   -21832.701
+SMUM02   Mumbai       2311    114261.754            41.268             49.443                      46.519   -14538.246
+SBEN02   Bengaluru    2494    121944.400            44.536             48.895                      47.039    -6855.600
+SBEN00   Bengaluru    2517    122847.381            44.946             48.807                      47.124    -5952.619
+SBEN03   Bengaluru    2471    123155.880            44.125             49.841                      46.147    -5644.120
+SBEN01   Bengaluru    2588    129436.616            46.214             50.014                      45.987      636.616
+store-nights with zero orders: 0 | night total P&L: -631513
+
+== margin_night_hour
+       orders      gmv  discount  net_revenue  rider  packaging   store  margin  refund  margin_after_refunds
+hour                                                                                                         
+0     12281.0  475.643    10.689      113.853   58.0        7.0  70.039 -21.187  13.315               -34.502
+1      8796.0  473.463    10.934      113.196   58.0        7.0  70.099 -21.903  11.682               -33.585
+2      5303.0  475.115    11.024      113.933   58.0        7.0  70.551 -21.619  12.569               -34.188
+3      2963.0  477.446    10.858      114.243   58.0        7.0  70.848 -21.606  15.546               -37.152
+
+== margin_by_group
+                         orders      gmv  discount  net_revenue   rider  packaging   store  margin  refund  margin_after_refunds
+night experiment_group                                                                                                          
+0     control           71512.0  574.035    11.691      138.716  34.812        7.0   0.000  96.904  10.444                86.459
+      free_delivery     72871.0  576.543    11.761      139.252  34.813        7.0   0.000  97.440  10.387                87.053
+1     control           13589.0  474.543    10.973      126.985  58.000        7.0  70.368  -8.383  12.978               -21.361
+      free_delivery     15754.0  475.536    10.725      102.258  58.000        7.0  70.114 -32.855  12.863               -45.718
+
+== exp_balance
+                                              free    control  p_value
+check                                                                 
+Assigned users (sample ratio test)       21098.000  20902.000    0.339
+Pre-launch orders/user                       3.408      3.414    0.826
+Pre-launch GMV/user                       1961.779   1972.911    0.534
+Pre-launch margin/user                     331.398    333.569    0.484
+City mix of ordering users (chi-square)        NaN        NaN    0.343
+
+== exp_effects
+                                                free  control    diff  ci_low  ci_high  lift_pct  p_value
+metric                                                                                                   
+Night conversion (share with a night order)    0.215    0.212   0.004  -0.004    0.011     1.668    0.377
+Night orders per assigned user                 0.747    0.650   0.097   0.067    0.126    14.855    0.000
+Night orders per converted user                3.469    3.070   0.398   0.329    0.467    12.971    0.000
+Night AOV (Rs)                               475.536  474.543   0.993  -4.207    6.193     0.209    0.708
+Margin per night order, before store cost     37.258   61.985 -24.727 -25.868  -23.586   -39.892    0.000
+Night margin per user, before store cost      27.821   40.298 -12.477 -14.155  -10.799   -30.962    0.000
+Night margin per user, after refunds          18.217   31.861 -13.644 -15.384  -11.905   -42.825    0.000
+Day orders per user                            3.454    3.421   0.033  -0.026    0.091     0.954    0.275
+All orders per user                            4.201    4.071   0.129   0.064    0.195     3.173    0.000
+All-day margin per user                      364.371  371.836  -7.465 -13.772   -1.158    -2.008    0.020
+All-day margin per user, after refunds       318.892  327.664  -8.773 -15.017   -2.529    -2.677    0.006
+
+== exp_weekly
+       free  control  lift_pct      lo      hi
+week                                          
+9     0.108    0.079    36.573  28.016  45.131
+10    0.100    0.079    27.188  18.898  35.478
+11    0.095    0.085    12.047   4.291  19.802
+12    0.090    0.079    14.423   6.471  22.376
+13    0.088    0.080    10.191   2.313  18.068
+14    0.092    0.081    12.509   4.678  20.341
+15    0.088    0.082     7.467  -0.373  15.307
+16    0.084    0.084    -0.029  -7.498   7.440
+
+Novelty: change in free-minus-control night orders per user per week = -0.003375 [-0.004254, -0.002495] p=0.000
+
+== bonus_day_behaviour
+                  pre_orders  d_orders  pre_per_week  post_day_per_week  change
+night_user                                                                     
+no night order         3.399     3.437         0.425               0.43   0.005
+ordered at night       3.454     3.439         0.432               0.43  -0.002
+
+Forecast holdout MAPE: model 4.4% | naive weekday mean 3.7%
+
+== night_forecast_weekly
+      forecast  trend_model
+week                       
+17      3570.0     3441.955
+18      3570.0     3394.799
+19      3570.0     3348.288
+20      3570.0     3302.415
+actual weekly {9: 3946, 10: 3766, 11: 3791, 12: 3560, 13: 3538, 14: 3637, 15: 3567, 16: 3538}
+
+delivered minutes / % within 10 and 15 min
+             mean  <lambda_0>  <lambda_1>
+night                                   
+0       9.121946    0.665840    0.967877
+1      12.514399    0.283509    0.803122
+
+8-week night P&L by city
+ city
+Bengaluru    -17816.0
+Gurugram    -265380.0
+Hyderabad   -263896.0
+Mumbai       -84422.0
+Name: pnl_8_weeks, dtype: float64
+
+== scenario_fee_for_all
+           orders    unit  refund  orders_per_store_night  weekly_pnl  weekly_pnl_after_refunds
+city                                                                                           
+Bengaluru    2374  60.562  13.136                  42.592    7823.952                 -7842.011
+Gurugram     1194  61.370  14.549                  21.421  -27590.379                -36316.691
+Hyderabad    1215  64.098  11.830                  21.798  -25277.753                -32497.932
+Mumbai       2067  63.795  13.937                  37.084    1841.495                -12629.847
+
+== actual_weekly_pnl_wk13_16
+           actual_weekly_pnl  after_refunds
+city                                       
+Bengaluru          -5188.707     -19976.007
+Gurugram          -33648.146     -42312.324
+Hyderabad         -32959.709     -40781.337
+Mumbai             -9796.451     -24307.759

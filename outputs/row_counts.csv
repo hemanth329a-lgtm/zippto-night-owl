@@ -1,0 +1,5 @@
+step,rows
+Raw rows,340249
+After removing duplicates,336547
+After removing test orders,335647
+Delivered orders (analysis set),316981
